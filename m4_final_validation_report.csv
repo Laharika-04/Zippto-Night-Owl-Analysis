@@ -1,0 +1,25 @@
+﻿Validation Check,Result,Status
+All 20 analytical deliverables present,True,PASS
+All 7 validation reports present,True,PASS
+All 27 exported files present,True,PASS
+All exported files exist,True,PASS
+All exported files readable,True,PASS
+No empty exported files,True,PASS
+All exported row counts matched,True,PASS
+All exported column structures matched,True,PASS
+All exported contents matched,True,PASS
+All exported validation reports passed,True,PASS
+All 27 file verifications passed,True,PASS
+All 42000 experiment customers present,True,PASS
+No duplicate experiment customers,True,PASS
+Both experiment groups present,True,PASS
+Night order count reconciliation,True,PASS
+All three statistical tests present,True,PASS
+All three confidence intervals present,True,PASS
+All 21 profitability metrics present,True,PASS
+All eight experiment weeks present,True,PASS
+All eight KPI metrics present,True,PASS
+All eight decision criteria present,True,PASS
+All eight business recommendations present,True,PASS
+All four future experiment groups present,True,PASS
+All eight future success criteria present,True,PASS

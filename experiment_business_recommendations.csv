@@ -1,0 +1,9 @@
+﻿Recommendation ID,Priority,Business Area,Recommendation,Supporting Evidence,Expected Outcome
+R01,Critical,Promotion Strategy,Do not scale unrestricted free delivery.,"Incremental variable contribution loss of INR 263,247.90.",Prevent further incremental financial losses.
+R02,High,Pricing Strategy,Test minimum basket value eligibility for free delivery.,Night AOV is INR 475.08 compared with day AOV of INR 575.30.,Improve basket value and contribution margin.
+R03,High,Customer Targeting,Test targeted incentives for selected customer segments.,"Conversion lift is not statistically significant, while order frequency increased by 14.85%.",Reduce unnecessary subsidies and improve promotion efficiency.
+R04,High,City Operations,Prioritise operational cost optimisation in Hyderabad.,Hyderabad has the lowest night contribution margin at INR -52.14 per order.,Reduce night delivery operating losses.
+R05,High,Customer Retention,Test sustainable loyalty benefits instead of blanket subsidies.,"Night customer repeat rate is 85.72%, but experiment frequency lift declined to -0.03% in week 8.",Encourage sustainable repeat purchasing.
+R06,High,Unit Economics,Improve variable contribution before expanding promotions.,Treatment variable margin is INR 37.26 per order versus INR 53.97 required for incremental break-even.,Improve incremental profitability.
+R07,Medium,Service Quality,Investigate and reduce night-order refund causes.,Night refunded-GMV rate is 2.72% compared with 1.81% for day orders.,Reduce revenue leakage and improve customer experience.
+R08,High,Experimentation,Conduct a new profitability-focused controlled experiment.,All eight experiment weeks were incrementally loss-making.,Identify a financially sustainable promotion strategy.

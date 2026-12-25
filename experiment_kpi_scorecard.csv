@@ -1,0 +1,9 @@
+﻿Metric,Control,Free Delivery,Impact,Assessment
+Customer conversion rate,21.1750%,21.5281%,+0.3531 percentage points,Not statistically significant
+Night orders per assigned user,0.6501,0.7467,+14.85%,Significant improvement
+Night orders per active user,3.0703,3.4685,+12.97%,Observed improvement
+Average order value,INR 474.54,INR 475.54,+0.21%,Minimal observed improvement
+Contribution margin per order,INR -8.31,INR -32.91,INR -24.60,Negative financial impact
+Contribution margin per assigned user,INR -5.4058,INR -24.5768,INR -19.1711,Significant deterioration
+Variable contribution per order,INR 61.99,INR 37.26,INR -24.73,Reduced profitability
+Variable contribution per assigned user,INR 40.2984,INR 27.8211,INR -12.4774,Negative incremental impact

@@ -1,0 +1,7 @@
+Cleaning Stage,Remaining Rows,Rows Removed
+Original raw dataset,340249,0
+After exact duplicate removal,339116,1133
+After hidden duplicate removal,336547,2569
+After test order removal,335647,900
+After excluding cancelled orders,326986,8661
+Final delivered orders after refund linking,316981,10005
